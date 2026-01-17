@@ -1,0 +1,10 @@
+[user]
+	signingkey = 01B47E02364506CE
+	name = Luis Sanchez Burgos
+	email = luissanchezburgos@hotmail.com
+[commit]
+	gpgsign = true
+[core]
+	editor = code
+[init]
+	defaultBranch = main
